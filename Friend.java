@@ -1,0 +1,28 @@
+//Object Class
+public class Friend {
+     //property class
+    String nama;
+    int usia;
+    String cita;
+    String hobi;
+
+    //Constructor
+    public Friend(String n, int u,String c,String h) {
+        nama = n;
+        usia = u;
+        cita = c;
+        hobi = h;
+    }
+
+    public void print() {
+        System.out.println(nama);
+        System.out.println("usia :" + usia);
+        System.out.println(cita);
+        System.out.println(hobi);
+
+    }
+
+
+}
+
+
